@@ -1,0 +1,1285 @@
+
+/* ==========================================
+   CERECITA 2.0
+   RESPONSIVE DESIGN
+   css/responsive.css
+========================================== */
+
+
+/* ==========================================
+   01. CONFIGURACIÓN ADAPTABLE
+========================================== */
+
+html {
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: calc(
+        80px + env(safe-area-inset-top, 0px)
+    );
+}
+
+body {
+    width: 100%;
+    min-width: 0;
+    overflow-x: hidden;
+}
+
+.page-container,
+main {
+    width: 100%;
+    min-width: 0;
+}
+
+.section {
+    max-width: 100%;
+}
+
+img {
+    max-width: 100%;
+}
+
+button,
+a {
+    touch-action: manipulation;
+}
+
+
+/* ==========================================
+   02. COMPUTADORAS Y PANTALLAS GRANDES
+========================================== */
+
+@media (min-width: 1200px) {
+
+    .section {
+        padding: 120px 8%;
+    }
+
+    .topbar {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .hero {
+        min-height: 100svh;
+        padding-top: 140px;
+        padding-bottom: 120px;
+    }
+
+    .hero-content {
+        max-width: 650px;
+    }
+
+    .hero-title {
+        font-size: 96px;
+    }
+
+    .hero-message {
+        max-width: 420px;
+        font-size: 17px;
+    }
+
+    .hero-dedication {
+        font-size: 22px;
+    }
+
+    .story-content {
+        max-width: 650px;
+    }
+
+    .story-content p {
+        font-size: 16px;
+    }
+
+    .photo-gallery {
+        max-width: 650px;
+        gap: 22px;
+    }
+
+    .notes-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        max-width: 920px;
+        gap: 20px;
+    }
+
+    .love-note {
+        min-height: 240px;
+        padding: 35px 22px;
+    }
+
+    .love-note p {
+        font-size: 14px;
+    }
+
+    .letter-paper {
+        max-width: 700px;
+        padding: 50px;
+    }
+
+    .letter-body p {
+        font-size: 17px;
+    }
+
+    .ela-content {
+        max-width: 650px;
+    }
+
+    .ela-content > p:not(.section-subtitle) {
+        font-size: 17px;
+    }
+
+}
+
+
+/* ==========================================
+   03. TABLETS Y PANTALLAS MEDIANAS
+========================================== */
+
+@media (max-width: 1024px) {
+
+    .section {
+        padding: 100px 7%;
+    }
+
+    .hero {
+        padding-top: 135px;
+        padding-bottom: 110px;
+    }
+
+    .hero-title {
+        font-size: clamp(58px, 10vw, 85px);
+    }
+
+    .story-content {
+        max-width: 580px;
+    }
+
+    .photo-gallery {
+        max-width: 560px;
+        gap: 18px;
+    }
+
+    .notes-container {
+        max-width: 650px;
+    }
+
+    .letter-paper {
+        max-width: 620px;
+        padding: 38px;
+    }
+
+}
+
+
+/* ==========================================
+   04. TABLETS VERTICALES
+========================================== */
+
+@media (max-width: 768px) {
+
+    .topbar {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .topbar-controls {
+        gap: 9px;
+    }
+
+    .logo {
+        font-size: 21px;
+        letter-spacing: -0.5px;
+    }
+
+    .music-button,
+    .theme-button {
+        width: 44px;
+        height: 44px;
+    }
+
+    .section {
+        padding: 90px 6%;
+    }
+
+    .section-heading {
+        max-width: 550px;
+    }
+
+    .section-heading h2 {
+        font-size: clamp(34px, 7vw, 48px);
+    }
+
+
+    /* PORTADA */
+
+    .hero {
+        min-height: 100vh;
+        min-height: 100svh;
+        padding-top: 125px;
+        padding-bottom: 110px;
+    }
+
+    .hero-title {
+        font-size: clamp(55px, 12vw, 80px);
+    }
+
+    .hero-message {
+        max-width: 380px;
+        font-size: 15px;
+    }
+
+    .hero-dedication {
+        max-width: 350px;
+        font-size: 19px;
+    }
+
+
+    /* HISTORIA */
+
+    .story-content {
+        max-width: 540px;
+    }
+
+    .story-quote {
+        padding: 32px 23px;
+    }
+
+
+    /* CONTADOR */
+
+    .relationship-counter {
+        max-width: 440px;
+    }
+
+    .counter-values {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .counter-item {
+        min-width: 0;
+    }
+
+    .counter-item span {
+        font-size: 36px;
+    }
+
+
+    /* RECUERDOS */
+
+    .photo-gallery {
+        max-width: 500px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: auto auto;
+        gap: 16px;
+    }
+
+    .photo-item {
+        width: 100%;
+    }
+
+
+    /* TARJETAS DE GABY */
+
+    .notes-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        max-width: 540px;
+        gap: 15px;
+    }
+
+    .love-note {
+        padding: 30px 18px 25px;
+    }
+
+
+    /* ELA */
+
+    .ela-section {
+        padding-top: 100px;
+        padding-bottom: 100px;
+    }
+
+    .ela-content {
+        max-width: 500px;
+    }
+
+    .ela-content h2 {
+        font-size: clamp(50px, 11vw, 75px);
+    }
+
+
+    /* CARTA */
+
+    .letter-paper {
+        max-width: 550px;
+        padding: 32px;
+    }
+
+
+    /* REGALO */
+
+    .gift-section {
+        padding-bottom: 100px;
+    }
+
+    .envelope {
+        max-width: 290px;
+    }
+
+}
+
+
+/* ==========================================
+   05. TELÉFONOS
+   IPHONE 13 / IPHONE 16
+========================================== */
+
+@media (max-width: 480px) {
+
+    body {
+        font-size: 15px;
+    }
+
+
+    /* BARRA SUPERIOR */
+
+    .topbar {
+        padding-left: 18px;
+        padding-right: 18px;
+        padding-bottom: 10px;
+    }
+
+    .logo {
+        font-size: 19px;
+        letter-spacing: -0.5px;
+        white-space: nowrap;
+    }
+
+    .topbar-controls {
+        gap: 8px;
+    }
+
+    .music-button,
+    .theme-button,
+    .icon-button {
+        width: 44px;
+        height: 44px;
+        flex-shrink: 0;
+    }
+
+
+    /* SECCIONES GENERALES */
+
+    .section {
+        padding: 75px 6%;
+    }
+
+    .section-heading {
+        width: 100%;
+    }
+
+    .section-heading h2 {
+        margin: 16px 0;
+        font-size: clamp(31px, 9vw, 40px);
+        letter-spacing: -0.8px;
+        line-height: 1.15;
+    }
+
+    .section-heading > .section-subtitle {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .section-heading > p:not(.section-subtitle) {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+
+    /* ======================================
+       PORTADA
+    ====================================== */
+
+    .hero {
+        min-height: 100vh;
+        min-height: 100svh;
+
+        padding:
+            calc(110px + env(safe-area-inset-top, 0px))
+            6%
+            calc(90px + env(safe-area-inset-bottom, 0px));
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .hero-date {
+        padding: 8px 15px;
+        margin-bottom: 18px;
+        font-size: 10px;
+        letter-spacing: 2.5px;
+    }
+
+    .hero-eyebrow {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .hero-title {
+        margin: 22px 0;
+        font-size: clamp(48px, 14vw, 65px);
+        line-height: 1.04;
+        letter-spacing: -2px;
+    }
+
+    .hero-title span {
+        margin-top: 5px;
+    }
+
+    .hero-message {
+        max-width: 310px;
+        margin: 18px auto;
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .hero-dedication {
+        max-width: 285px;
+        margin: 20px auto 25px;
+        font-size: 18px;
+        line-height: 1.5;
+    }
+
+    .hero-signature {
+        margin-top: 20px;
+        font-size: 13px;
+    }
+
+    .primary-button {
+        width: 100%;
+        max-width: 270px;
+        min-width: 0;
+        min-height: 52px;
+        padding: 15px 20px;
+        font-size: 14px;
+    }
+
+
+    /* DECORACIONES DE PORTADA */
+
+    .hero-cherry {
+        top: 13%;
+        right: 8%;
+        font-size: 36px;
+    }
+
+    .hero-bow {
+        bottom: 15%;
+        left: 5%;
+        font-size: 45px;
+        opacity: 0.25;
+    }
+
+    .hero-heart {
+        bottom: 18%;
+        right: 6%;
+        font-size: 30px;
+        opacity: 0.25;
+    }
+
+    .hero-decoration::before {
+        top: 23%;
+        left: 5%;
+        font-size: 23px;
+    }
+
+    .hero-decoration::after {
+        top: 35%;
+        right: 5%;
+        font-size: 20px;
+    }
+
+    .scroll-indicator {
+        bottom: calc(
+            20px + env(safe-area-inset-bottom, 0px)
+        );
+        gap: 5px;
+        font-size: 8px;
+        letter-spacing: 1.2px;
+    }
+
+    .scroll-arrow {
+        font-size: 19px;
+    }
+
+
+    /* ======================================
+       NUESTRA HISTORIA
+    ====================================== */
+
+    .story-content {
+        width: 100%;
+        margin: 25px auto;
+    }
+
+    .story-content p {
+        font-size: 15px;
+        line-height: 1.9;
+    }
+
+    .story-quote {
+        margin: 30px 0;
+        padding: 30px 20px;
+        border-radius: 24px;
+    }
+
+    .story-quote h3 {
+        font-size: 29px;
+    }
+
+    .story-quote p {
+        font-size: 14px;
+    }
+
+    .story-content .story-ending {
+        font-size: 21px;
+    }
+
+
+    /* ======================================
+       CONTADOR DE RELACIÓN
+    ====================================== */
+
+    .relationship-counter {
+        width: 100%;
+        margin-top: 32px;
+        padding: 24px 12px;
+        border-radius: 25px;
+    }
+
+    .counter-title {
+        font-size: 11px;
+        line-height: 1.7;
+    }
+
+    .counter-values {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 7px;
+        margin: 22px 0;
+    }
+
+    .counter-item {
+        min-width: 0;
+        padding: 15px 3px;
+        border-radius: 15px;
+        gap: 6px;
+    }
+
+    .counter-item span {
+        font-size: clamp(27px, 8vw, 35px);
+        line-height: 1.2;
+        font-variant-numeric: tabular-nums;
+    }
+
+    .counter-item small {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .counter-footer {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+
+    /* ======================================
+       RECUERDOS
+    ====================================== */
+
+    .photo-gallery {
+        width: 100%;
+        max-width: 300px;
+
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto;
+        grid-auto-rows: auto;
+
+        gap: 24px;
+        margin: 35px auto 25px;
+    }
+
+    .photo-item {
+        width: 100%;
+        min-width: 0;
+        padding: 9px 9px 13px;
+        border-radius: 12px;
+    }
+
+    .photo-main,
+    .photo-secondary {
+        grid-row: auto;
+        margin-top: 0;
+    }
+
+    .photo-main {
+        transform: rotate(-1.5deg);
+    }
+
+    .photo-secondary {
+        transform: rotate(1.5deg);
+    }
+
+    .photo-item img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 9 / 16;
+        object-fit: cover;
+        border-radius: 7px;
+    }
+
+    .photo-item figcaption {
+        position: static;
+        font-size: 13px;
+        line-height: 1.5;
+        padding: 12px 6px 3px;
+    }
+
+    .photo-message {
+        min-height: 140px;
+        padding: 20px;
+        transform: rotate(-1deg);
+    }
+
+    .photo-message p {
+        font-size: 20px;
+    }
+
+    .gallery-footer {
+        margin-top: 28px;
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+
+    /* ======================================
+       GABY — SEIS TARJETAS
+    ====================================== */
+
+    .notes-container {
+        width: 100%;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        margin: 30px auto 0;
+    }
+
+    .love-note {
+        min-width: 0;
+        min-height: 220px;
+        padding: 29px 12px 20px;
+        gap: 10px;
+        border-radius: 20px;
+    }
+
+    .note-number {
+        top: 10px;
+        left: 11px;
+        font-size: 11px;
+    }
+
+    .note-symbol {
+        width: 45px;
+        height: 45px;
+        font-size: 23px;
+    }
+
+    .love-note h3 {
+        font-size: 19px;
+        line-height: 1.2;
+    }
+
+    .love-note p {
+        font-size: 12.5px;
+        line-height: 1.7;
+        overflow-wrap: break-word;
+    }
+
+    .gaby-ending {
+        margin-top: 35px;
+        font-size: 26px;
+        line-height: 1.4;
+    }
+
+
+    /* ======================================
+       MI CERECITA
+    ====================================== */
+
+    .cherry-symbol {
+        margin: 15px auto;
+        font-size: 60px;
+    }
+
+    .cerecita-content {
+        width: 100%;
+    }
+
+    .cerecita-photo {
+        width: 100%;
+        max-width: 265px;
+        margin: 30px auto;
+    }
+
+    .cerecita-promise {
+        margin: 30px auto;
+        padding: 30px 20px;
+        border-radius: 25px;
+    }
+
+    .promise-decoration {
+        font-size: 30px;
+    }
+
+    .cerecita-promise blockquote {
+        font-size: clamp(26px, 7.5vw, 32px);
+        line-height: 1.4;
+    }
+
+    .cerecita-promise p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .cerecita-content .cerecita-signature {
+        font-size: 21px;
+    }
+
+
+    /* ======================================
+       ELA — GOTHIC ROMANCE
+    ====================================== */
+
+    .ela-section {
+        min-height: 85svh;
+        padding: 90px 6%;
+    }
+
+    .ela-content {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .ela-section .section-subtitle {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .ela-content h2 {
+        font-size: clamp(45px, 12vw, 60px);
+        line-height: 1.05;
+        letter-spacing: -1.5px;
+    }
+
+    .ela-content > p:not(.section-subtitle) {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    .ela-interests {
+        gap: 7px;
+        margin: 25px auto;
+    }
+
+    .ela-interests span {
+        padding: 8px 12px;
+        font-size: 10px;
+    }
+
+    .ela-quote {
+        font-size: 29px;
+        line-height: 1.35;
+    }
+
+    .ela-signature {
+        font-size: 14px;
+    }
+
+    .ela-moon {
+        top: 6%;
+        left: 6%;
+        font-size: 50px;
+    }
+
+    .ela-star {
+        font-size: 25px;
+    }
+
+    .ela-heart {
+        font-size: 42px;
+    }
+
+    .ela-decoration::before,
+    .ela-decoration::after {
+        font-size: 40px;
+    }
+
+
+    /* ======================================
+       CARTA DE CUMPLEAÑOS
+    ====================================== */
+
+    .birthday-letter {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .letter-paper {
+        width: 100%;
+        max-width: 100%;
+        margin: 30px auto 0;
+        padding: 30px 21px;
+        border-radius: 10px 10px 22px 22px;
+    }
+
+    .letter-header {
+        padding-bottom: 22px;
+        margin-bottom: 22px;
+    }
+
+    .letter-decoration {
+        font-size: 42px;
+    }
+
+    .letter-header .letter-date {
+        font-size: 10px;
+    }
+
+    .letter-header h3 {
+        font-size: 29px;
+        line-height: 1.3;
+    }
+
+    .letter-body p {
+        font-size: 15px;
+        line-height: 1.95;
+        margin-bottom: 20px;
+    }
+
+    .letter-promise {
+        margin: 28px 0;
+        padding: 25px 15px;
+        border-radius: 18px;
+    }
+
+    .letter-promise blockquote {
+        font-size: 25px;
+        line-height: 1.45;
+    }
+
+    .letter-signature {
+        margin-top: 25px;
+        padding-top: 20px;
+    }
+
+    .letter-signature strong {
+        font-size: 31px;
+    }
+
+
+    /* ======================================
+       SOBRE Y REGALO
+    ====================================== */
+
+    .gift-section {
+        padding-top: 90px;
+        padding-bottom: 90px;
+    }
+
+    .envelope-container {
+        width: 100%;
+        margin-top: 50px;
+        margin-bottom: 30px;
+    }
+
+    .envelope {
+        width: 100%;
+        max-width: 280px;
+        height: 180px;
+    }
+
+    .envelope-letter > span:first-child {
+        font-size: 8px;
+        letter-spacing: 1.5px;
+    }
+
+    .envelope-letter > span:last-child {
+        font-size: 21px;
+    }
+
+    #envelopeHint {
+        margin-top: 22px;
+        font-size: 12px;
+    }
+
+    .reveal-card {
+        width: 100%;
+        padding: 0 18px;
+        border-radius: 24px;
+        overflow-wrap: break-word;
+    }
+
+    .invitation-content {
+        padding: 30px 0;
+    }
+
+    .invitation-subtitle {
+        font-size: 9px;
+        letter-spacing: 1.6px;
+    }
+
+    .tattoo-symbol {
+        font-size: 55px;
+    }
+
+    .tattoo-lyrics {
+        font-size: clamp(23px, 6.5vw, 29px);
+        line-height: 1.5;
+    }
+
+    .tattoo-line {
+        font-size: inherit;
+    }
+
+    .gift-message {
+        padding: 28px 0;
+    }
+
+    .gift-message h3 {
+        font-size: 29px;
+        line-height: 1.2;
+    }
+
+    .gift-message > p:not(.invitation-subtitle) {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    .gift-message .gift-promise {
+        font-size: 18px;
+    }
+
+
+    /* ======================================
+       DESPEDIDA
+    ====================================== */
+
+    .footer {
+        padding: 65px 6%;
+        padding-bottom: calc(
+            65px + env(safe-area-inset-bottom, 0px)
+        );
+    }
+
+    .footer-decoration {
+        font-size: 45px;
+    }
+
+    .footer h2 {
+        font-size: 36px;
+        line-height: 1.2;
+    }
+
+    .footer .footer-dedication {
+        font-size: 17px;
+    }
+
+    .footer .footer-signature {
+        font-size: 21px;
+    }
+
+    .footer small {
+        font-size: 9px;
+        line-height: 2.2;
+    }
+
+}
+
+
+/* ==========================================
+   06. TELÉFONOS PEQUEÑOS
+========================================== */
+
+@media (max-width: 360px) {
+
+    .section {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .topbar {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .logo {
+        font-size: 17px;
+    }
+
+    .topbar-controls {
+        gap: 6px;
+    }
+
+    .hero-title {
+        font-size: 46px;
+    }
+
+    .hero-message {
+        font-size: 13px;
+    }
+
+    .hero-dedication {
+        font-size: 16px;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .relationship-counter {
+        padding: 20px 8px;
+    }
+
+    .counter-values {
+        gap: 5px;
+    }
+
+    .counter-item {
+        padding: 13px 3px;
+    }
+
+    .counter-item span {
+        font-size: 27px;
+    }
+
+    .counter-item small {
+        font-size: 7px;
+    }
+
+    .photo-gallery {
+        max-width: 265px;
+    }
+
+    .notes-container {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 300px;
+    }
+
+    .love-note {
+        min-height: 180px;
+        padding: 25px 20px;
+    }
+
+    .love-note p {
+        font-size: 14px;
+    }
+
+    .letter-paper {
+        padding: 27px 17px;
+    }
+
+    .letter-promise {
+        padding: 22px 12px;
+    }
+
+    .letter-promise blockquote {
+        font-size: 23px;
+    }
+
+    .ela-content h2 {
+        font-size: 43px;
+    }
+
+    .envelope {
+        max-width: 255px;
+    }
+
+}
+
+
+/* ==========================================
+   07. PANTALLAS DE POCA ALTURA
+========================================== */
+
+@media (max-height: 700px) and (orientation: portrait) {
+
+    .hero {
+        padding-top: calc(
+            95px + env(safe-area-inset-top, 0px)
+        );
+
+        padding-bottom: calc(
+            80px + env(safe-area-inset-bottom, 0px)
+        );
+    }
+
+    .hero-date {
+        margin-bottom: 12px;
+    }
+
+    .hero-title {
+        margin: 15px 0;
+    }
+
+    .hero-message {
+        margin: 14px auto;
+    }
+
+    .hero-dedication {
+        margin: 15px auto 20px;
+    }
+
+}
+
+
+/* ==========================================
+   08. ORIENTACIÓN HORIZONTAL
+========================================== */
+
+@media (max-height: 500px) and (orientation: landscape) {
+
+    .hero {
+        min-height: auto;
+        padding-top: calc(
+            110px + env(safe-area-inset-top, 0px)
+        );
+        padding-bottom: 75px;
+    }
+
+    .hero-title {
+        font-size: 55px;
+    }
+
+    .scroll-indicator {
+        display: none;
+    }
+
+    .ela-section {
+        min-height: auto;
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+
+    .section {
+        padding-left: 8%;
+        padding-right: 8%;
+    }
+
+}
+
+
+/* ==========================================
+   09. IPHONE — SAFE AREAS
+========================================== */
+
+@supports (padding: env(safe-area-inset-top)) {
+
+    .topbar {
+        padding-top: calc(
+            10px + env(safe-area-inset-top, 0px)
+        );
+
+        padding-left: max(
+            18px,
+            env(safe-area-inset-left, 0px)
+        );
+
+        padding-right: max(
+            18px,
+            env(safe-area-inset-right, 0px)
+        );
+    }
+
+    .section {
+        padding-left: max(
+            6%,
+            calc(env(safe-area-inset-left, 0px) + 12px)
+        );
+
+        padding-right: max(
+            6%,
+            calc(env(safe-area-inset-right, 0px) + 12px)
+        );
+    }
+
+}
+
+
+/* ==========================================
+   10. COMPATIBILIDAD TÁCTIL
+========================================== */
+
+@media (pointer: coarse) {
+
+    .music-button,
+    .theme-button {
+        min-width: 44px;
+        min-height: 44px;
+    }
+
+    .primary-button {
+        min-height: 52px;
+    }
+
+    .photo-item img {
+        cursor: pointer;
+    }
+
+}
+
+@media (hover: none) {
+
+    .love-note:hover {
+        transform: none;
+    }
+
+    .photo-main:hover {
+        transform: rotate(-1.5deg);
+    }
+
+    .photo-secondary:hover {
+        transform: rotate(1.5deg);
+    }
+
+}
+
+
+/* ==========================================
+   11. ACCESIBILIDAD
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto !important;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        animation-delay: 0s !important;
+        animation-iteration-count: 1 !important;
+    }
+
+    .animate-on-scroll {
+        opacity: 1 !important;
+    }
+
+}
+
+
+/* ==========================================
+   FIN — CERECITA 2.0
+   HECHO CON AMOR PARA GABY
+========================================== */
